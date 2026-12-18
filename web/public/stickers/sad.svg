@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<ellipse cx="80" cy="150" rx="46" ry="6" fill="#000" opacity=".08"/>
+<path d="M30 112c-8-40 18-80 50-80s58 40 50 80c-4 22-26 30-50 30s-46-8-50-30z" fill="#e3f0ff" stroke="#3b2f5c" stroke-width="5"/>
+<circle cx="62" cy="90" r="6" fill="#3b2f5c"/><circle cx="98" cy="90" r="6" fill="#3b2f5c"/><path d="M68 112q12-10 24 0" fill="none" stroke="#3b2f5c" stroke-width="5" stroke-linecap="round"/>
+<text x="80" y="28" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="22" fill="#3b2f5c" stroke="#fff" stroke-width="5" paint-order="stroke">Sad...</text>
+<path d="M60 98q-4 10 0 14 4-4 0-14z" fill="#6ec6ff"/>
+</svg>

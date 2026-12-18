@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<ellipse cx="80" cy="150" rx="46" ry="6" fill="#000" opacity=".08"/>
+<path d="M30 112c-8-40 18-80 50-80s58 40 50 80c-4 22-26 30-50 30s-46-8-50-30z" fill="#fff6e0" stroke="#3b2f5c" stroke-width="5"/>
+<path d="M54 88l10-6-10-6M106 88l-10-6 10-6" fill="none" stroke="#3b2f5c" stroke-width="5" stroke-linecap="round"/><ellipse cx="50" cy="104" rx="9" ry="5" fill="#ff8fa3" opacity=".7"/><ellipse cx="110" cy="104" rx="9" ry="5" fill="#ff8fa3" opacity=".7"/><path d="M64 102q16 18 32 0z" fill="#3b2f5c"/>
+<text x="80" y="28" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="22" fill="#3b2f5c" stroke="#fff" stroke-width="5" paint-order="stroke">Yay!</text>
+<path d="M64 36l16-30 16 30z" fill="#ff9f43" stroke="#3b2f5c" stroke-width="4" stroke-linejoin="round"/><circle cx="30" cy="50" r="4" fill="#5b4bf5"/><circle cx="136" cy="44" r="4" fill="#ff4d6d"/><rect x="20" y="80" width="8" height="4" fill="#2ecc71" transform="rotate(30 24 82)"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<ellipse cx="80" cy="150" rx="46" ry="6" fill="#000" opacity=".08"/>
+<path d="M30 112c-8-40 18-80 50-80s58 40 50 80c-4 22-26 30-50 30s-46-8-50-30z" fill="#e9e6ff" stroke="#3b2f5c" stroke-width="5"/>
+<path d="M54 90q8 6 16 0M90 90q8 6 16 0" fill="none" stroke="#3b2f5c" stroke-width="5" stroke-linecap="round"/><ellipse cx="80" cy="110" rx="6" ry="4" fill="#3b2f5c"/>
+<text x="80" y="28" text-anchor="middle" font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="800" font-size="22" fill="#3b2f5c" stroke="#fff" stroke-width="5" paint-order="stroke">Zzz</text>
+<text x="120" y="66" font-family="Arial" font-weight="800" font-size="20" fill="#7a6cf0">z</text><text x="132" y="50" font-family="Arial" font-weight="800" font-size="26" fill="#7a6cf0">Z</text>
+</svg>
