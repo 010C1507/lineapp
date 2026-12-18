@@ -1,0 +1,7 @@
+{
+  "name": "chatra-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": { "e2e": "node e2e.mjs" },
+  "dependencies": { "socket.io-client": "^4.8.1" }
+}

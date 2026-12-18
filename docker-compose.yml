@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: chatra
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-chatra}
+      POSTGRES_DB: chatra
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chatra"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+
+  server:
+    build: ./server
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://chatra:${POSTGRES_PASSWORD:-chatra}@db:5432/chatra
+      REDIS_URL: redis://redis:6379
+      STORAGE_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on:
+      db: { condition: service_healthy }
+      redis: { condition: service_started }
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+      args:
+        VITE_TURN_URL: ${VITE_TURN_URL:-}
+        VITE_TURN_USERNAME: ${VITE_TURN_USERNAME:-}
+        VITE_TURN_CREDENTIAL: ${VITE_TURN_CREDENTIAL:-}
+    ports: ["${WEB_PORT:-8080}:80"]
+    depends_on: [server]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  uploads:
